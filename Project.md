@@ -1,12 +1,12 @@
-Problem Statement
+## Problem Statement
 
 In Ghana, finding reliable professionals to contract to do small businesses is very difficult. Most of the time, people call a friend or colleague to ask if they know someone who could potentially do the job or might simply roam the neighborhood for a while until they came across a person or sign that leads them to a contractor. Most of the time, the measure of the contractors’ ability are inaccurate predictions as a result of conversations with these contractors. This also poses a security threat as there is no way to identify a contractor in the case of bad work done or as in many cases, theft.
 
-Proposed Solution
+## Proposed Solution
 
 Ghanaians require a web application that links clients to contractors. In this application, contractors sign up to the app with their identifying information and in some cases, will need to provide extra details for the sake of security. Clients should be able to log in to the application and search for contractors within a given distance from them that could possibly complete the job. Alternatively, clients can put up a job description and contractors can sift through tasks in an attempt to match with a client. The client selects one or more desired contractors to complete the job, and gets a match when a contractor accepts his job, and then will be able to text and call each other through the application to finally decide on whether or not the job gets done.
 
-Domain Objects
+### Domain Objects
 
 •	Task – A task that that has been posted for contractors to be able to sift through.
 
@@ -22,7 +22,7 @@ Domain Objects
 
 •	Advertisement – Contractors will be able to pay to advertise their job
 
-Human Users
+### Human Users
 
 •	Anonymous user – A user that is not logged into the application
 
@@ -32,7 +32,7 @@ Human Users
 
 •	Contractor – A person that has signed up for jobs
 
-User Functionality
+### User Functionality
 
 •	Anonymous user
 
@@ -93,7 +93,7 @@ o	Review users
 
 
 
-User-User relations
+### User-User relations
 
 •	Anonymous 
 
@@ -126,7 +126,7 @@ o	Receive payment from client
 
 
 
-User-Object relations
+### User-Object relations
 
 
 •	Anonymous
@@ -169,7 +169,7 @@ o	Create and Read reviews
 o	Read news
 
 
-Object-Object Relations
+### Object-Object Relations
 
 •	Task 
 
