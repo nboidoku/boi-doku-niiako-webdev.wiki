@@ -58,6 +58,7 @@ o	Review users
 
 
 User-User relations
+
 •	Anonymous 
 o	None
 
@@ -77,6 +78,7 @@ o	Receive payment from client
 
 
 User-Object relations
+
 •	Anonymous
 o	Read newsfeed
 o	Read ratings/reviews
@@ -100,6 +102,7 @@ o	Create and Read reviews
 o	Read news
 
 Object-Object Relations
+
 •	Task 
 o	Match
 o	News
