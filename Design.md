@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/0B_0UYsvpPw-RRzJYZTdPbUwtS28/view?usp=sharing)
+![](https://github.com/nboidoku/boi-doku-niiako-webdev/blob/master/public/project/ThumbUML.png)
