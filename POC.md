@@ -4,11 +4,18 @@ As a result I would be using the google Maps Distance Matrix API which can take 
 
 It can be tested out right here, with Towns and Cities
 Try:
+
 Lisbon, Portugal
+
 Madrid, Spain
+
 Paris, France
+
 Tema, Ghana
+
 Accra, Ghana
+
 Kumasi, Ghana
+
 
 https://boi-doku-niiako-webdev.herokuapp.com/project/poc/
